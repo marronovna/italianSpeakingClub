@@ -293,6 +293,10 @@ a:active {
     margin: 0px;
   }
 
+  .news {
+  font-size: 14px;
+}
+
   .schedule {
     font-size: 20px;
   }
