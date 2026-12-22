@@ -300,6 +300,7 @@ a:active {
   .text_button {
     display: flex;
     align-items: center;
+    align-self: center;
     max-width: 250px;
     font-size: 17px;
     color: rgba(159, 149, 137, 0.965);
