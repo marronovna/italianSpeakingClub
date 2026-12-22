@@ -315,7 +315,7 @@ a:active {
   }
 }
 
-@media screen and (max-width: 450px) {
+@media screen and (max-width: 550px) {
 
   .column_objects {
     padding: 10px;
